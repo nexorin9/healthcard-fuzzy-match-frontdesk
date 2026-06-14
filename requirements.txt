@@ -1,0 +1,27 @@
+# 健康卡跨院通用『主索引边角化解助手』运行依赖
+# 锁版本可在不同机器上复现
+
+# 归一化
+opencc-python-reimplemented==0.1.7
+
+# 拼音
+pypinyin==0.51.0
+
+# 编辑距离 / 字符串相似度
+python-Levenshtein==0.25.1
+jellyfish==0.11.2
+
+# CLI / 终端体验
+click==8.1.7
+rich==13.7.1
+
+# 数据模型与配置
+pydantic==2.6.4
+python-dotenv==1.0.1
+
+# 报告模板
+jinja2==3.1.3
+
+# 开发 / 测试（可执行 pip install -r requirements-dev.txt 再装）
+pytest==8.1.1
+pytest-cov==4.1.0

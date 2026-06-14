@@ -1,0 +1,1902 @@
+[
+  {
+    "pid": "8765616a...",
+    "id_card": "440104********740X",
+    "name": "陶甜亮",
+    "name_pinyin": [
+      "tao",
+      "tian",
+      "liang"
+    ],
+    "name_initials": "ttl",
+    "birth_date": "1928-09-13",
+    "gender": "F",
+    "phone": "",
+    "source_system": "his_central_hangzhou",
+    "created_at": "2026-06-14 17:12:43.026822+00:00",
+    "is_active": true,
+    "linked_pid": null,
+    "age_band": "65+"
+  },
+  {
+    "pid": "f829f08f...",
+    "id_card": "",
+    "name": "计锋",
+    "name_pinyin": [
+      "ji",
+      "feng"
+    ],
+    "name_initials": "jf",
+    "birth_date": "2001-07-07",
+    "gender": "U",
+    "phone": "",
+    "source_system": "his_central_shanghai",
+    "created_at": "2026-06-14 17:12:43.026822+00:00",
+    "is_active": true,
+    "linked_pid": null,
+    "age_band": "18-44"
+  },
+  {
+    "pid": "be47b915...",
+    "id_card": "",
+    "name": "慕容颖峰",
+    "name_pinyin": [
+      "mu",
+      "rong",
+      "ying",
+      "feng"
+    ],
+    "name_initials": "mryf",
+    "birth_date": "1906-09-08",
+    "gender": "M",
+    "phone": "",
+    "source_system": "his_central_wuhan",
+    "created_at": "2026-06-14 17:12:43.026822+00:00",
+    "is_active": true,
+    "linked_pid": null,
+    "age_band": "65+"
+  },
+  {
+    "pid": "2b2990dc...",
+    "id_card": "420102********9421",
+    "name": "钭刚斌",
+    "name_pinyin": [
+      "tou",
+      "gang",
+      "bin"
+    ],
+    "name_initials": "tgb",
+    "birth_date": "1980-07-15",
+    "gender": "F",
+    "phone": "",
+    "source_system": "his_central_chengdu",
+    "created_at": "2026-06-14 17:12:43.026822+00:00",
+    "is_active": true,
+    "linked_pid": null,
+    "age_band": "45-64"
+  },
+  {
+    "pid": "79aa11ab...",
+    "id_card": "510104********423X",
+    "name": "宫高",
+    "name_pinyin": [
+      "gong",
+      "gao"
+    ],
+    "name_initials": "gg",
+    "birth_date": "1926-10-06",
+    "gender": "",
+    "phone": "",
+    "source_system": "his_central_shanghai",
+    "created_at": "2026-06-14 17:12:43.026822+00:00",
+    "is_active": true,
+    "linked_pid": null,
+    "age_band": "65+"
+  },
+  {
+    "pid": "85fa8264...",
+    "id_card": "310101********2457",
+    "name": "薄建明",
+    "name_pinyin": [
+      "bo",
+      "jian",
+      "ming"
+    ],
+    "name_initials": "bjm",
+    "birth_date": "1910-09-07",
+    "gender": "",
+    "phone": "",
+    "source_system": "his_central_guangzhou",
+    "created_at": "2026-06-14 17:12:43.026822+00:00",
+    "is_active": true,
+    "linked_pid": null,
+    "age_band": "65+"
+  },
+  {
+    "pid": "c0521d75...",
+    "id_card": "510104********4788",
+    "name": "苗萍",
+    "name_pinyin": [
+      "miao",
+      "ping"
+    ],
+    "name_initials": "mp",
+    "birth_date": "2021-08-21",
+    "gender": "F",
+    "phone": "",
+    "source_system": "his_central_hangzhou",
+    "created_at": "2026-06-14 17:12:43.035398+00:00",
+    "is_active": true,
+    "linked_pid": null,
+    "age_band": "<18"
+  },
+  {
+    "pid": "49e29f6d...",
+    "id_card": "330106********5807",
+    "name": "丁帅明",
+    "name_pinyin": [
+      "ding",
+      "shuai",
+      "ming"
+    ],
+    "name_initials": "dsm",
+    "birth_date": "1969-05-25",
+    "gender": "F",
+    "phone": "",
+    "source_system": "his_central_chengdu",
+    "created_at": "2026-06-14 17:12:43.035398+00:00",
+    "is_active": true,
+    "linked_pid": null,
+    "age_band": "45-64"
+  },
+  {
+    "pid": "bb1eddd8...",
+    "id_card": "",
+    "name": "浦天",
+    "name_pinyin": [
+      "pu",
+      "tian"
+    ],
+    "name_initials": "pt",
+    "birth_date": "2000-01-20",
+    "gender": "F",
+    "phone": "",
+    "source_system": "his_central_beijing",
+    "created_at": "2026-06-14 17:12:43.035398+00:00",
+    "is_active": true,
+    "linked_pid": null,
+    "age_band": "18-44"
+  },
+  {
+    "pid": "8332cbd4...",
+    "id_card": "610103********7911",
+    "name": "孔萍",
+    "name_pinyin": [
+      "kong",
+      "ping"
+    ],
+    "name_initials": "kp",
+    "birth_date": "1935-08-06",
+    "gender": "",
+    "phone": "",
+    "source_system": "his_central_hangzhou",
+    "created_at": "2026-06-14 17:12:43.035398+00:00",
+    "is_active": true,
+    "linked_pid": null,
+    "age_band": "65+"
+  },
+  {
+    "pid": "f77b0cac...",
+    "id_card": "440104********2419",
+    "name": "秦萍豪",
+    "name_pinyin": [
+      "qin",
+      "ping",
+      "hao"
+    ],
+    "name_initials": "qph",
+    "birth_date": "1924-02-08",
+    "gender": "M",
+    "phone": "",
+    "source_system": "his_central_wuhan",
+    "created_at": "2026-06-14 17:12:43.035398+00:00",
+    "is_active": true,
+    "linked_pid": null,
+    "age_band": "65+"
+  },
+  {
+    "pid": "9888e74f...",
+    "id_card": "500103********5145",
+    "name": "习雪伟",
+    "name_pinyin": [
+      "xi",
+      "xue",
+      "wei"
+    ],
+    "name_initials": "xxw",
+    "birth_date": "1954-07-24",
+    "gender": "U",
+    "phone": "",
+    "source_system": "his_central_wuhan",
+    "created_at": "2026-06-14 17:12:43.035398+00:00",
+    "is_active": true,
+    "linked_pid": null,
+    "age_band": "65+"
+  },
+  {
+    "pid": "1462aa5b...",
+    "id_card": "320102********1688",
+    "name": "邵国明",
+    "name_pinyin": [
+      "shao",
+      "guo",
+      "ming"
+    ],
+    "name_initials": "sgm",
+    "birth_date": "1947-11-14",
+    "gender": "",
+    "phone": "",
+    "source_system": "his_central_guangzhou",
+    "created_at": "2026-06-14 17:12:43.035398+00:00",
+    "is_active": true,
+    "linked_pid": null,
+    "age_band": "65+"
+  },
+  {
+    "pid": "8e5648a6...",
+    "id_card": "320102********8098",
+    "name": "程志远",
+    "name_pinyin": [
+      "cheng",
+      "zhi",
+      "yuan"
+    ],
+    "name_initials": "czy",
+    "birth_date": "1998-03-16",
+    "gender": "M",
+    "phone": "",
+    "source_system": "his_central_wuhan",
+    "created_at": "2026-06-14 17:12:43.035398+00:00",
+    "is_active": true,
+    "linked_pid": null,
+    "age_band": "18-44"
+  },
+  {
+    "pid": "56cccbc7...",
+    "id_card": "330104********6538",
+    "name": "封月明",
+    "name_pinyin": [
+      "feng",
+      "yue",
+      "ming"
+    ],
+    "name_initials": "fym",
+    "birth_date": "2008-07-09",
+    "gender": "",
+    "phone": "",
+    "source_system": "his_central_beijing",
+    "created_at": "2026-06-14 17:12:43.035398+00:00",
+    "is_active": true,
+    "linked_pid": null,
+    "age_band": "<18"
+  },
+  {
+    "pid": "a8d27803...",
+    "id_card": "500103********3843",
+    "name": "阎兰豪",
+    "name_pinyin": [
+      "yan",
+      "lan",
+      "hao"
+    ],
+    "name_initials": "ylh",
+    "birth_date": "2007-08-28",
+    "gender": "U",
+    "phone": "",
+    "source_system": "his_central_hangzhou",
+    "created_at": "2026-06-14 17:12:43.035398+00:00",
+    "is_active": true,
+    "linked_pid": null,
+    "age_band": "<18"
+  },
+  {
+    "pid": "dc76f8fa...",
+    "id_card": "110105********5970",
+    "name": "晏媛峰",
+    "name_pinyin": [
+      "yan",
+      "yuan",
+      "feng"
+    ],
+    "name_initials": "yyf",
+    "birth_date": "2014-11-06",
+    "gender": "U",
+    "phone": "",
+    "source_system": "his_central_beijing",
+    "created_at": "2026-06-14 17:12:43.035398+00:00",
+    "is_active": true,
+    "linked_pid": null,
+    "age_band": "<18"
+  },
+  {
+    "pid": "cfb589f8...",
+    "id_card": "510107********8468",
+    "name": "岑强",
+    "name_pinyin": [
+      "cen",
+      "qiang"
+    ],
+    "name_initials": "cq",
+    "birth_date": "1965-02-06",
+    "gender": "F",
+    "phone": "",
+    "source_system": "his_central_guangzhou",
+    "created_at": "2026-06-14 17:12:43.035398+00:00",
+    "is_active": true,
+    "linked_pid": null,
+    "age_band": "45-64"
+  },
+  {
+    "pid": "b8512b16...",
+    "id_card": "320102********3393",
+    "name": "殴雷斌",
+    "name_pinyin": [
+      "ou",
+      "lei",
+      "bin"
+    ],
+    "name_initials": "olb",
+    "birth_date": "1952-09-26",
+    "gender": "M",
+    "phone": "",
+    "source_system": "his_central_wuhan",
+    "created_at": "2026-06-14 17:12:43.035398+00:00",
+    "is_active": true,
+    "linked_pid": null,
+    "age_band": "65+"
+  },
+  {
+    "pid": "e2a2c8ca...",
+    "id_card": "330104********2424",
+    "name": "阿依古丽·买买提",
+    "name_pinyin": [
+      "a",
+      "yi",
+      "gu",
+      "li",
+      "·",
+      "mai",
+      "mai",
+      "ti"
+    ],
+    "name_initials": "ayglmmt",
+    "birth_date": "1989-08-12",
+    "gender": "F",
+    "phone": "",
+    "source_system": "his_central_beijing",
+    "created_at": "2026-06-14 17:12:43.035398+00:00",
+    "is_active": true,
+    "linked_pid": null,
+    "age_band": "18-44"
+  },
+  {
+    "pid": "8788ec4c...",
+    "id_card": "330106********7380",
+    "name": "古超强",
+    "name_pinyin": [
+      "gu",
+      "chao",
+      "qiang"
+    ],
+    "name_initials": "gcq",
+    "birth_date": "1947-08-12",
+    "gender": "F",
+    "phone": "",
+    "source_system": "his_central_shanghai",
+    "created_at": "2026-06-14 17:12:43.035398+00:00",
+    "is_active": true,
+    "linked_pid": null,
+    "age_band": "65+"
+  },
+  {
+    "pid": "9d5c427a...",
+    "id_card": "510104********3587",
+    "name": "仲孙天亮",
+    "name_pinyin": [
+      "zhong",
+      "sun",
+      "tian",
+      "liang"
+    ],
+    "name_initials": "zstl",
+    "birth_date": "1971-10-11",
+    "gender": "U",
+    "phone": "",
+    "source_system": "his_central_beijing",
+    "created_at": "2026-06-14 17:12:43.035398+00:00",
+    "is_active": true,
+    "linked_pid": null,
+    "age_band": "45-64"
+  },
+  {
+    "pid": "e1295a24...",
+    "id_card": "440104********6325",
+    "name": "广风伟",
+    "name_pinyin": [
+      "guang",
+      "feng",
+      "wei"
+    ],
+    "name_initials": "gfw",
+    "birth_date": "1953-08-19",
+    "gender": "F",
+    "phone": "",
+    "source_system": "his_central_guangzhou",
+    "created_at": "2026-06-14 17:12:43.035398+00:00",
+    "is_active": true,
+    "linked_pid": null,
+    "age_band": "65+"
+  },
+  {
+    "pid": "ec7ec3ac...",
+    "id_card": "310101********3323",
+    "name": "买买提·艾力",
+    "name_pinyin": [
+      "mai",
+      "mai",
+      "ti",
+      "·",
+      "ai",
+      "li"
+    ],
+    "name_initials": "mmtal",
+    "birth_date": "2004-12-29",
+    "gender": "",
+    "phone": "",
+    "source_system": "his_central_guangzhou",
+    "created_at": "2026-06-14 17:12:43.035398+00:00",
+    "is_active": true,
+    "linked_pid": null,
+    "age_band": "18-44"
+  },
+  {
+    "pid": "2bf1112c...",
+    "id_card": "500103********7790",
+    "name": "盛媛平",
+    "name_pinyin": [
+      "sheng",
+      "yuan",
+      "ping"
+    ],
+    "name_initials": "syp",
+    "birth_date": "1942-06-28",
+    "gender": "",
+    "phone": "",
+    "source_system": "his_central_hangzhou",
+    "created_at": "2026-06-14 17:12:43.035398+00:00",
+    "is_active": true,
+    "linked_pid": null,
+    "age_band": "65+"
+  },
+  {
+    "pid": "f8dd4396...",
+    "id_card": "330104********8894",
+    "name": "萨仁高娃",
+    "name_pinyin": [
+      "sa",
+      "ren",
+      "gao",
+      "wa"
+    ],
+    "name_initials": "srgw",
+    "birth_date": "1937-05-01",
+    "gender": "M",
+    "phone": "",
+    "source_system": "his_central_shanghai",
+    "created_at": "2026-06-14 17:12:43.035398+00:00",
+    "is_active": true,
+    "linked_pid": null,
+    "age_band": "65+"
+  },
+  {
+    "pid": "cd21fa12...",
+    "id_card": "440104********9712",
+    "name": "广冬明",
+    "name_pinyin": [
+      "guang",
+      "dong",
+      "ming"
+    ],
+    "name_initials": "gdm",
+    "birth_date": "1930-07-26",
+    "gender": "U",
+    "phone": "",
+    "source_system": "his_central_chengdu",
+    "created_at": "2026-06-14 17:12:43.035398+00:00",
+    "is_active": true,
+    "linked_pid": null,
+    "age_band": "65+"
+  },
+  {
+    "pid": "45bb44aa...",
+    "id_card": "330104********5503",
+    "name": "赵峰高",
+    "name_pinyin": [
+      "zhao",
+      "feng",
+      "gao"
+    ],
+    "name_initials": "zfg",
+    "birth_date": "2020-03-07",
+    "gender": "F",
+    "phone": "",
+    "source_system": "his_central_chengdu",
+    "created_at": "2026-06-14 17:12:43.035398+00:00",
+    "is_active": true,
+    "linked_pid": null,
+    "age_band": "<18"
+  },
+  {
+    "pid": "9a4393b5...",
+    "id_card": "110105********197X",
+    "name": "诸葛夏伟",
+    "name_pinyin": [
+      "zhu",
+      "ge",
+      "xia",
+      "wei"
+    ],
+    "name_initials": "zgxw",
+    "birth_date": "1990-02-24",
+    "gender": "M",
+    "phone": "",
+    "source_system": "his_central_chengdu",
+    "created_at": "2026-06-14 17:12:43.035398+00:00",
+    "is_active": true,
+    "linked_pid": null,
+    "age_band": "18-44"
+  },
+  {
+    "pid": "f9693e78...",
+    "id_card": "510104********1154",
+    "name": "弓宇豪",
+    "name_pinyin": [
+      "gong",
+      "yu",
+      "hao"
+    ],
+    "name_initials": "gyh",
+    "birth_date": "2012-02-14",
+    "gender": "M",
+    "phone": "",
+    "source_system": "his_central_shanghai",
+    "created_at": "2026-06-14 17:12:43.035398+00:00",
+    "is_active": true,
+    "linked_pid": null,
+    "age_band": "<18"
+  },
+  {
+    "pid": "d09ad113...",
+    "id_card": "420102********9896",
+    "name": "娄波豪",
+    "name_pinyin": [
+      "lou",
+      "bo",
+      "hao"
+    ],
+    "name_initials": "lbh",
+    "birth_date": "1980-09-11",
+    "gender": "M",
+    "phone": "",
+    "source_system": "his_central_chengdu",
+    "created_at": "2026-06-14 17:12:43.035398+00:00",
+    "is_active": true,
+    "linked_pid": null,
+    "age_band": "45-64"
+  },
+  {
+    "pid": "ea71c37c...",
+    "id_card": "330106********7776",
+    "name": "廖鹏",
+    "name_pinyin": [
+      "liao",
+      "peng"
+    ],
+    "name_initials": "lp",
+    "birth_date": "1958-11-05",
+    "gender": "M",
+    "phone": "",
+    "source_system": "his_central_beijing",
+    "created_at": "2026-06-14 17:12:43.035398+00:00",
+    "is_active": true,
+    "linked_pid": null,
+    "age_band": "65+"
+  },
+  {
+    "pid": "d8c8ba48...",
+    "id_card": "330104********453X",
+    "name": "全玲峰",
+    "name_pinyin": [
+      "quan",
+      "ling",
+      "feng"
+    ],
+    "name_initials": "qlf",
+    "birth_date": "1999-08-06",
+    "gender": "U",
+    "phone": "",
+    "source_system": "his_central_chengdu",
+    "created_at": "2026-06-14 17:12:43.035398+00:00",
+    "is_active": true,
+    "linked_pid": null,
+    "age_band": "18-44"
+  },
+  {
+    "pid": "71d16820...",
+    "id_card": "310101********8334",
+    "name": "湛颖",
+    "name_pinyin": [
+      "zhan",
+      "ying"
+    ],
+    "name_initials": "zy",
+    "birth_date": "1931-01-19",
+    "gender": "",
+    "phone": "",
+    "source_system": "his_central_chengdu",
+    "created_at": "2026-06-14 17:12:43.035398+00:00",
+    "is_active": true,
+    "linked_pid": null,
+    "age_band": "65+"
+  },
+  {
+    "pid": "af22db1d...",
+    "id_card": "500103********1670",
+    "name": "诸怡明",
+    "name_pinyin": [
+      "zhu",
+      "yi",
+      "ming"
+    ],
+    "name_initials": "zym",
+    "birth_date": "2024-09-21",
+    "gender": "M",
+    "phone": "",
+    "source_system": "his_central_chengdu",
+    "created_at": "2026-06-14 17:12:43.035398+00:00",
+    "is_active": true,
+    "linked_pid": null,
+    "age_band": "<18"
+  },
+  {
+    "pid": "4a436a63...",
+    "id_card": "330104********8716",
+    "name": "卓深",
+    "name_pinyin": [
+      "zhuo",
+      "shen"
+    ],
+    "name_initials": "zs",
+    "birth_date": "2024-03-14",
+    "gender": "U",
+    "phone": "",
+    "source_system": "his_central_wuhan",
+    "created_at": "2026-06-14 17:12:43.035398+00:00",
+    "is_active": true,
+    "linked_pid": null,
+    "age_band": "<18"
+  },
+  {
+    "pid": "b211bccb...",
+    "id_card": "330104********4792",
+    "name": "汲明",
+    "name_pinyin": [
+      "ji",
+      "ming"
+    ],
+    "name_initials": "jm",
+    "birth_date": "1988-01-23",
+    "gender": "U",
+    "phone": "",
+    "source_system": "his_central_guangzhou",
+    "created_at": "2026-06-14 17:12:43.035398+00:00",
+    "is_active": true,
+    "linked_pid": null,
+    "age_band": "18-44"
+  },
+  {
+    "pid": "223c5134...",
+    "id_card": "500103********713X",
+    "name": "夔国",
+    "name_pinyin": [
+      "kui",
+      "guo"
+    ],
+    "name_initials": "kg",
+    "birth_date": "1911-09-21",
+    "gender": "M",
+    "phone": "",
+    "source_system": "his_central_wuhan",
+    "created_at": "2026-06-14 17:12:43.035398+00:00",
+    "is_active": true,
+    "linked_pid": null,
+    "age_band": "65+"
+  },
+  {
+    "pid": "eb31e6e0...",
+    "id_card": "610103********4539",
+    "name": "阎念亮",
+    "name_pinyin": [
+      "yan",
+      "nian",
+      "liang"
+    ],
+    "name_initials": "ynl",
+    "birth_date": "1963-03-05",
+    "gender": "M",
+    "phone": "",
+    "source_system": "his_central_chengdu",
+    "created_at": "2026-06-14 17:12:43.035398+00:00",
+    "is_active": true,
+    "linked_pid": null,
+    "age_band": "45-64"
+  },
+  {
+    "pid": "9ee3dfee...",
+    "id_card": "310101********5552",
+    "name": "盛湖",
+    "name_pinyin": [
+      "sheng",
+      "hu"
+    ],
+    "name_initials": "sh",
+    "birth_date": "1938-12-29",
+    "gender": "M",
+    "phone": "",
+    "source_system": "his_central_hangzhou",
+    "created_at": "2026-06-14 17:12:43.035398+00:00",
+    "is_active": true,
+    "linked_pid": null,
+    "age_band": "65+"
+  },
+  {
+    "pid": "e55f0ae5...",
+    "id_card": "330106********6983",
+    "name": "宇文念明",
+    "name_pinyin": [
+      "yu",
+      "wen",
+      "nian",
+      "ming"
+    ],
+    "name_initials": "ywnm",
+    "birth_date": "1987-09-25",
+    "gender": "F",
+    "phone": "",
+    "source_system": "his_central_hangzhou",
+    "created_at": "2026-06-14 17:12:43.035398+00:00",
+    "is_active": true,
+    "linked_pid": null,
+    "age_band": "18-44"
+  },
+  {
+    "pid": "6ad58864...",
+    "id_card": "110105********6295",
+    "name": "郑萍",
+    "name_pinyin": [
+      "zheng",
+      "ping"
+    ],
+    "name_initials": "zp",
+    "birth_date": "1995-03-28",
+    "gender": "",
+    "phone": "",
+    "source_system": "his_central_hangzhou",
+    "created_at": "2026-06-14 17:12:43.035398+00:00",
+    "is_active": true,
+    "linked_pid": null,
+    "age_band": "18-44"
+  },
+  {
+    "pid": "20740251...",
+    "id_card": "320102********5345",
+    "name": "支文伟",
+    "name_pinyin": [
+      "zhi",
+      "wen",
+      "wei"
+    ],
+    "name_initials": "zww",
+    "birth_date": "2018-11-29",
+    "gender": "F",
+    "phone": "",
+    "source_system": "his_central_wuhan",
+    "created_at": "2026-06-14 17:12:43.035398+00:00",
+    "is_active": true,
+    "linked_pid": null,
+    "age_band": "<18"
+  },
+  {
+    "pid": "9960abc5...",
+    "id_card": "440305********6648",
+    "name": "时莉亮",
+    "name_pinyin": [
+      "shi",
+      "li",
+      "liang"
+    ],
+    "name_initials": "sll",
+    "birth_date": "2004-08-17",
+    "gender": "F",
+    "phone": "",
+    "source_system": "his_central_hangzhou",
+    "created_at": "2026-06-14 17:12:43.035398+00:00",
+    "is_active": true,
+    "linked_pid": null,
+    "age_band": "18-44"
+  },
+  {
+    "pid": "db135516...",
+    "id_card": "110105********6163",
+    "name": "潘龙伟",
+    "name_pinyin": [
+      "pan",
+      "long",
+      "wei"
+    ],
+    "name_initials": "plw",
+    "birth_date": "1957-11-07",
+    "gender": "F",
+    "phone": "",
+    "source_system": "his_central_chengdu",
+    "created_at": "2026-06-14 17:12:43.035398+00:00",
+    "is_active": true,
+    "linked_pid": null,
+    "age_band": "65+"
+  },
+  {
+    "pid": "2f615fe6...",
+    "id_card": "110105********1683",
+    "name": "甄媛平",
+    "name_pinyin": [
+      "zhen",
+      "yuan",
+      "ping"
+    ],
+    "name_initials": "zyp",
+    "birth_date": "1924-07-12",
+    "gender": "F",
+    "phone": "",
+    "source_system": "his_central_wuhan",
+    "created_at": "2026-06-14 17:12:43.035398+00:00",
+    "is_active": true,
+    "linked_pid": null,
+    "age_band": "65+"
+  },
+  {
+    "pid": "90ec672e...",
+    "id_card": "110105********2838",
+    "name": "闫帅明",
+    "name_pinyin": [
+      "yan",
+      "shuai",
+      "ming"
+    ],
+    "name_initials": "ysm",
+    "birth_date": "1941-02-24",
+    "gender": "M",
+    "phone": "",
+    "source_system": "his_central_wuhan",
+    "created_at": "2026-06-14 17:12:43.035398+00:00",
+    "is_active": true,
+    "linked_pid": null,
+    "age_band": "65+"
+  },
+  {
+    "pid": "bbab4c72...",
+    "id_card": "330104********4895",
+    "name": "太叔莲峰",
+    "name_pinyin": [
+      "tai",
+      "shu",
+      "lian",
+      "feng"
+    ],
+    "name_initials": "tslf",
+    "birth_date": "1906-09-02",
+    "gender": "U",
+    "phone": "",
+    "source_system": "his_central_guangzhou",
+    "created_at": "2026-06-14 17:12:43.035398+00:00",
+    "is_active": true,
+    "linked_pid": null,
+    "age_band": "65+"
+  },
+  {
+    "pid": "806d3a88...",
+    "id_card": "610103********5522",
+    "name": "乐勇峰",
+    "name_pinyin": [
+      "yue",
+      "yong",
+      "feng"
+    ],
+    "name_initials": "yyf",
+    "birth_date": "2024-08-12",
+    "gender": "U",
+    "phone": "",
+    "source_system": "his_central_shanghai",
+    "created_at": "2026-06-14 17:12:43.035398+00:00",
+    "is_active": true,
+    "linked_pid": null,
+    "age_band": "<18"
+  },
+  {
+    "pid": "12032f76...",
+    "id_card": "420102********7239",
+    "name": "亓官静峰",
+    "name_pinyin": [
+      "qi",
+      "guan",
+      "jing",
+      "feng"
+    ],
+    "name_initials": "qgjf",
+    "birth_date": "2019-03-14",
+    "gender": "M",
+    "phone": "",
+    "source_system": "his_central_guangzhou",
+    "created_at": "2026-06-14 17:12:43.035398+00:00",
+    "is_active": true,
+    "linked_pid": null,
+    "age_band": "<18"
+  },
+  {
+    "pid": "105d193b...",
+    "id_card": "440305********4312",
+    "name": "危强",
+    "name_pinyin": [
+      "wei",
+      "qiang"
+    ],
+    "name_initials": "wq",
+    "birth_date": "1980-05-21",
+    "gender": "",
+    "phone": "",
+    "source_system": "his_central_beijing",
+    "created_at": "2026-06-14 17:12:43.035398+00:00",
+    "is_active": true,
+    "linked_pid": null,
+    "age_band": "45-64"
+  },
+  {
+    "pid": "c71a204a...",
+    "id_card": "",
+    "name": "宗政建斌",
+    "name_pinyin": [
+      "zong",
+      "zheng",
+      "jian",
+      "bin"
+    ],
+    "name_initials": "zzjb",
+    "birth_date": "1910-03-22",
+    "gender": "F",
+    "phone": "",
+    "source_system": "his_central_chengdu",
+    "created_at": "2026-06-14 17:12:43.035398+00:00",
+    "is_active": true,
+    "linked_pid": null,
+    "age_band": "65+"
+  },
+  {
+    "pid": "843e94a3...",
+    "id_card": "610103********3108",
+    "name": "酆夏伟",
+    "name_pinyin": [
+      "feng",
+      "xia",
+      "wei"
+    ],
+    "name_initials": "fxw",
+    "birth_date": "1972-12-19",
+    "gender": "F",
+    "phone": "",
+    "source_system": "his_central_beijing",
+    "created_at": "2026-06-14 17:12:43.035398+00:00",
+    "is_active": true,
+    "linked_pid": null,
+    "age_band": "45-64"
+  },
+  {
+    "pid": "e11fbb77...",
+    "id_card": "440104********8544",
+    "name": "习月",
+    "name_pinyin": [
+      "xi",
+      "yue"
+    ],
+    "name_initials": "xy",
+    "birth_date": "2008-05-19",
+    "gender": "F",
+    "phone": "",
+    "source_system": "his_central_guangzhou",
+    "created_at": "2026-06-14 17:12:43.035398+00:00",
+    "is_active": true,
+    "linked_pid": null,
+    "age_band": "<18"
+  },
+  {
+    "pid": "144f737a...",
+    "id_card": "420102********1565",
+    "name": "郭亮",
+    "name_pinyin": [
+      "guo",
+      "liang"
+    ],
+    "name_initials": "gl",
+    "birth_date": "2001-08-28",
+    "gender": "U",
+    "phone": "",
+    "source_system": "his_central_wuhan",
+    "created_at": "2026-06-14 17:12:43.035398+00:00",
+    "is_active": true,
+    "linked_pid": null,
+    "age_band": "18-44"
+  },
+  {
+    "pid": "6ff44924...",
+    "id_card": "330106********4037",
+    "name": "夔亮",
+    "name_pinyin": [
+      "kui",
+      "liang"
+    ],
+    "name_initials": "kl",
+    "birth_date": "1974-09-06",
+    "gender": "",
+    "phone": "",
+    "source_system": "his_central_shanghai",
+    "created_at": "2026-06-14 17:12:43.035398+00:00",
+    "is_active": true,
+    "linked_pid": null,
+    "age_band": "45-64"
+  },
+  {
+    "pid": "e1716a03...",
+    "id_card": "500103********3230",
+    "name": "别勇峰",
+    "name_pinyin": [
+      "bie",
+      "yong",
+      "feng"
+    ],
+    "name_initials": "byf",
+    "birth_date": "1937-12-17",
+    "gender": "",
+    "phone": "",
+    "source_system": "his_central_hangzhou",
+    "created_at": "2026-06-14 17:12:43.035398+00:00",
+    "is_active": true,
+    "linked_pid": null,
+    "age_band": "65+"
+  },
+  {
+    "pid": "7af321c2...",
+    "id_card": "440104********7001",
+    "name": "宣文斌",
+    "name_pinyin": [
+      "xuan",
+      "wen",
+      "bin"
+    ],
+    "name_initials": "xwb",
+    "birth_date": "1910-03-31",
+    "gender": "U",
+    "phone": "",
+    "source_system": "his_central_guangzhou",
+    "created_at": "2026-06-14 17:12:43.035398+00:00",
+    "is_active": true,
+    "linked_pid": null,
+    "age_band": "65+"
+  },
+  {
+    "pid": "7c2fac67...",
+    "id_card": "500103********9220",
+    "name": "皮倩",
+    "name_pinyin": [
+      "pi",
+      "qian"
+    ],
+    "name_initials": "pq",
+    "birth_date": "1998-03-31",
+    "gender": "F",
+    "phone": "",
+    "source_system": "his_central_guangzhou",
+    "created_at": "2026-06-14 17:12:43.035398+00:00",
+    "is_active": true,
+    "linked_pid": null,
+    "age_band": "18-44"
+  },
+  {
+    "pid": "35da762a...",
+    "id_card": "500103********2765",
+    "name": "党语强",
+    "name_pinyin": [
+      "dang",
+      "yu",
+      "qiang"
+    ],
+    "name_initials": "dyq",
+    "birth_date": "1982-01-17",
+    "gender": "F",
+    "phone": "",
+    "source_system": "his_central_hangzhou",
+    "created_at": "2026-06-14 17:12:43.035398+00:00",
+    "is_active": true,
+    "linked_pid": null,
+    "age_band": "18-44"
+  },
+  {
+    "pid": "6ddc0eb4...",
+    "id_card": "",
+    "name": "羊莉伟",
+    "name_pinyin": [
+      "yang",
+      "li",
+      "wei"
+    ],
+    "name_initials": "ylw",
+    "birth_date": "1980-05-17",
+    "gender": "",
+    "phone": "",
+    "source_system": "his_central_chengdu",
+    "created_at": "2026-06-14 17:12:43.035398+00:00",
+    "is_active": true,
+    "linked_pid": null,
+    "age_band": "45-64"
+  },
+  {
+    "pid": "fd88af3f...",
+    "id_card": "500103********3426",
+    "name": "禄国华",
+    "name_pinyin": [
+      "lu",
+      "guo",
+      "hua"
+    ],
+    "name_initials": "lgh",
+    "birth_date": "1904-04-01",
+    "gender": "",
+    "phone": "",
+    "source_system": "his_central_chengdu",
+    "created_at": "2026-06-14 17:12:43.035398+00:00",
+    "is_active": true,
+    "linked_pid": null,
+    "age_band": "65+"
+  },
+  {
+    "pid": "7f9e0dab...",
+    "id_card": "330104********5698",
+    "name": "上官江",
+    "name_pinyin": [
+      "shang",
+      "guan",
+      "jiang"
+    ],
+    "name_initials": "sgj",
+    "birth_date": "1962-08-13",
+    "gender": "M",
+    "phone": "",
+    "source_system": "his_central_hangzhou",
+    "created_at": "2026-06-14 17:12:43.035398+00:00",
+    "is_active": true,
+    "linked_pid": null,
+    "age_band": "45-64"
+  },
+  {
+    "pid": "7658d03e...",
+    "id_card": "500103********1524",
+    "name": "终思强",
+    "name_pinyin": [
+      "zhong",
+      "si",
+      "qiang"
+    ],
+    "name_initials": "zsq",
+    "birth_date": "1994-12-20",
+    "gender": "F",
+    "phone": "",
+    "source_system": "his_central_hangzhou",
+    "created_at": "2026-06-14 17:12:43.035398+00:00",
+    "is_active": true,
+    "linked_pid": null,
+    "age_band": "18-44"
+  },
+  {
+    "pid": "6a2a350b...",
+    "id_card": "420102********7437",
+    "name": "却静强",
+    "name_pinyin": [
+      "que",
+      "jing",
+      "qiang"
+    ],
+    "name_initials": "qjq",
+    "birth_date": "1934-12-19",
+    "gender": "M",
+    "phone": "",
+    "source_system": "his_central_shanghai",
+    "created_at": "2026-06-14 17:12:43.035398+00:00",
+    "is_active": true,
+    "linked_pid": null,
+    "age_band": "65+"
+  },
+  {
+    "pid": "595d3578...",
+    "id_card": "",
+    "name": "公冶杰辉",
+    "name_pinyin": [
+      "gong",
+      "ye",
+      "jie",
+      "hui"
+    ],
+    "name_initials": "gyjh",
+    "birth_date": "2007-09-27",
+    "gender": "U",
+    "phone": "",
+    "source_system": "his_central_beijing",
+    "created_at": "2026-06-14 17:12:43.035398+00:00",
+    "is_active": true,
+    "linked_pid": null,
+    "age_band": "<18"
+  },
+  {
+    "pid": "5250db80...",
+    "id_card": "110105********4431",
+    "name": "毕楠斌",
+    "name_pinyin": [
+      "bi",
+      "nan",
+      "bin"
+    ],
+    "name_initials": "bnb",
+    "birth_date": "1950-01-20",
+    "gender": "M",
+    "phone": "",
+    "source_system": "his_central_hangzhou",
+    "created_at": "2026-06-14 17:12:43.035398+00:00",
+    "is_active": true,
+    "linked_pid": null,
+    "age_band": "65+"
+  },
+  {
+    "pid": "254ae32c...",
+    "id_card": "330106********5804",
+    "name": "酆怡峰",
+    "name_pinyin": [
+      "feng",
+      "yi",
+      "feng"
+    ],
+    "name_initials": "fyf",
+    "birth_date": "1962-11-29",
+    "gender": "",
+    "phone": "",
+    "source_system": "his_central_shanghai",
+    "created_at": "2026-06-14 17:12:43.035398+00:00",
+    "is_active": true,
+    "linked_pid": null,
+    "age_band": "45-64"
+  },
+  {
+    "pid": "349937a3...",
+    "id_card": "510107********3694",
+    "name": "郑志峰",
+    "name_pinyin": [
+      "zheng",
+      "zhi",
+      "feng"
+    ],
+    "name_initials": "zzf",
+    "birth_date": "1969-04-30",
+    "gender": "M",
+    "phone": "",
+    "source_system": "his_central_chengdu",
+    "created_at": "2026-06-14 17:12:43.035398+00:00",
+    "is_active": true,
+    "linked_pid": null,
+    "age_band": "45-64"
+  },
+  {
+    "pid": "2be10873...",
+    "id_card": "440305********4005",
+    "name": "杜秋平",
+    "name_pinyin": [
+      "du",
+      "qiu",
+      "ping"
+    ],
+    "name_initials": "dqp",
+    "birth_date": "1916-03-25",
+    "gender": "F",
+    "phone": "",
+    "source_system": "his_central_chengdu",
+    "created_at": "2026-06-14 17:12:43.035398+00:00",
+    "is_active": true,
+    "linked_pid": null,
+    "age_band": "65+"
+  },
+  {
+    "pid": "2970ad00...",
+    "id_card": "440104********6162",
+    "name": "皮秋秋",
+    "name_pinyin": [
+      "pi",
+      "qiu",
+      "qiu"
+    ],
+    "name_initials": "pqq",
+    "birth_date": "2025-01-14",
+    "gender": "",
+    "phone": "",
+    "source_system": "his_central_hangzhou",
+    "created_at": "2026-06-14 17:12:43.035398+00:00",
+    "is_active": true,
+    "linked_pid": null,
+    "age_band": "<18"
+  },
+  {
+    "pid": "6d8e6f48...",
+    "id_card": "330104********9325",
+    "name": "廉可峰",
+    "name_pinyin": [
+      "lian",
+      "ke",
+      "feng"
+    ],
+    "name_initials": "lkf",
+    "birth_date": "1925-02-05",
+    "gender": "",
+    "phone": "",
+    "source_system": "his_central_beijing",
+    "created_at": "2026-06-14 17:12:43.035398+00:00",
+    "is_active": true,
+    "linked_pid": null,
+    "age_band": "65+"
+  },
+  {
+    "pid": "265b640a...",
+    "id_card": "320102********1269",
+    "name": "米磊平",
+    "name_pinyin": [
+      "mi",
+      "lei",
+      "ping"
+    ],
+    "name_initials": "mlp",
+    "birth_date": "1969-11-04",
+    "gender": "",
+    "phone": "",
+    "source_system": "his_central_beijing",
+    "created_at": "2026-06-14 17:12:43.035398+00:00",
+    "is_active": true,
+    "linked_pid": null,
+    "age_band": "45-64"
+  },
+  {
+    "pid": "b65d4852...",
+    "id_card": "510104********3510",
+    "name": "亓官莲莲",
+    "name_pinyin": [
+      "qi",
+      "guan",
+      "lian",
+      "lian"
+    ],
+    "name_initials": "qgll",
+    "birth_date": "1925-04-21",
+    "gender": "M",
+    "phone": "",
+    "source_system": "his_central_guangzhou",
+    "created_at": "2026-06-14 17:12:43.035398+00:00",
+    "is_active": true,
+    "linked_pid": null,
+    "age_band": "65+"
+  },
+  {
+    "pid": "e9fcffad...",
+    "id_card": "330104********6651",
+    "name": "孔怡伟",
+    "name_pinyin": [
+      "kong",
+      "yi",
+      "wei"
+    ],
+    "name_initials": "kyw",
+    "birth_date": "1997-02-12",
+    "gender": "",
+    "phone": "",
+    "source_system": "his_central_chengdu",
+    "created_at": "2026-06-14 17:12:43.035398+00:00",
+    "is_active": true,
+    "linked_pid": null,
+    "age_band": "18-44"
+  },
+  {
+    "pid": "ddfcc945...",
+    "id_card": "440104********1906",
+    "name": "杭婷伟",
+    "name_pinyin": [
+      "hang",
+      "ting",
+      "wei"
+    ],
+    "name_initials": "htw",
+    "birth_date": "1905-10-20",
+    "gender": "U",
+    "phone": "",
+    "source_system": "his_central_shanghai",
+    "created_at": "2026-06-14 17:12:43.035398+00:00",
+    "is_active": true,
+    "linked_pid": null,
+    "age_band": "65+"
+  },
+  {
+    "pid": "d5c58675...",
+    "id_card": "330104********4275",
+    "name": "伊力亚尔·艾合买提",
+    "name_pinyin": [
+      "yi",
+      "li",
+      "ya",
+      "er",
+      "·",
+      "ai",
+      "he",
+      "mai",
+      "ti"
+    ],
+    "name_initials": "ylyeahmt",
+    "birth_date": "2020-07-21",
+    "gender": "M",
+    "phone": "",
+    "source_system": "his_central_hangzhou",
+    "created_at": "2026-06-14 17:12:43.035398+00:00",
+    "is_active": true,
+    "linked_pid": null,
+    "age_band": "<18"
+  },
+  {
+    "pid": "7e6ba3c2...",
+    "id_card": "110105********9515",
+    "name": "廉鹏",
+    "name_pinyin": [
+      "lian",
+      "peng"
+    ],
+    "name_initials": "lp",
+    "birth_date": "1908-08-08",
+    "gender": "M",
+    "phone": "",
+    "source_system": "his_central_hangzhou",
+    "created_at": "2026-06-14 17:12:43.035398+00:00",
+    "is_active": true,
+    "linked_pid": null,
+    "age_band": "65+"
+  },
+  {
+    "pid": "02865f25...",
+    "id_card": "",
+    "name": "巫风斌",
+    "name_pinyin": [
+      "wu",
+      "feng",
+      "bin"
+    ],
+    "name_initials": "wfb",
+    "birth_date": "1950-06-04",
+    "gender": "",
+    "phone": "",
+    "source_system": "his_central_chengdu",
+    "created_at": "2026-06-14 17:12:43.035398+00:00",
+    "is_active": true,
+    "linked_pid": null,
+    "age_band": "65+"
+  },
+  {
+    "pid": "b5916933...",
+    "id_card": "330104********3275",
+    "name": "习红平",
+    "name_pinyin": [
+      "xi",
+      "hong",
+      "ping"
+    ],
+    "name_initials": "xhp",
+    "birth_date": "2021-04-23",
+    "gender": "U",
+    "phone": "",
+    "source_system": "his_central_beijing",
+    "created_at": "2026-06-14 17:12:43.035398+00:00",
+    "is_active": true,
+    "linked_pid": null,
+    "age_band": "<18"
+  },
+  {
+    "pid": "8bf50713...",
+    "id_card": "330104********9734",
+    "name": "邰天峰",
+    "name_pinyin": [
+      "tai",
+      "tian",
+      "feng"
+    ],
+    "name_initials": "ttf",
+    "birth_date": "1999-02-12",
+    "gender": "M",
+    "phone": "",
+    "source_system": "his_central_shanghai",
+    "created_at": "2026-06-14 17:12:43.035398+00:00",
+    "is_active": true,
+    "linked_pid": null,
+    "age_band": "18-44"
+  },
+  {
+    "pid": "5e312aa4...",
+    "id_card": "330106********3303",
+    "name": "屈英",
+    "name_pinyin": [
+      "qu",
+      "ying"
+    ],
+    "name_initials": "qy",
+    "birth_date": "1933-05-27",
+    "gender": "F",
+    "phone": "",
+    "source_system": "his_central_hangzhou",
+    "created_at": "2026-06-14 17:12:43.035398+00:00",
+    "is_active": true,
+    "linked_pid": null,
+    "age_band": "65+"
+  },
+  {
+    "pid": "a8674092...",
+    "id_card": "610103********9905",
+    "name": "毕磊平",
+    "name_pinyin": [
+      "bi",
+      "lei",
+      "ping"
+    ],
+    "name_initials": "blp",
+    "birth_date": "2007-05-13",
+    "gender": "F",
+    "phone": "",
+    "source_system": "his_central_wuhan",
+    "created_at": "2026-06-14 17:12:43.035398+00:00",
+    "is_active": true,
+    "linked_pid": null,
+    "age_band": "18-44"
+  },
+  {
+    "pid": "94429449...",
+    "id_card": "110105********8172",
+    "name": "司徒华",
+    "name_pinyin": [
+      "si",
+      "tu",
+      "hua"
+    ],
+    "name_initials": "sth",
+    "birth_date": "1987-11-19",
+    "gender": "M",
+    "phone": "",
+    "source_system": "his_central_beijing",
+    "created_at": "2026-06-14 17:12:43.035398+00:00",
+    "is_active": true,
+    "linked_pid": null,
+    "age_band": "18-44"
+  },
+  {
+    "pid": "3ff8d472...",
+    "id_card": "320102********3307",
+    "name": "袁磊平",
+    "name_pinyin": [
+      "yuan",
+      "lei",
+      "ping"
+    ],
+    "name_initials": "ylp",
+    "birth_date": "1917-07-21",
+    "gender": "U",
+    "phone": "",
+    "source_system": "his_central_hangzhou",
+    "created_at": "2026-06-14 17:12:43.035398+00:00",
+    "is_active": true,
+    "linked_pid": null,
+    "age_band": "65+"
+  },
+  {
+    "pid": "5adf9659...",
+    "id_card": "440305********8362",
+    "name": "雷勇豪",
+    "name_pinyin": [
+      "lei",
+      "yong",
+      "hao"
+    ],
+    "name_initials": "lyh",
+    "birth_date": "2024-07-24",
+    "gender": "U",
+    "phone": "",
+    "source_system": "his_central_shanghai",
+    "created_at": "2026-06-14 17:12:43.035398+00:00",
+    "is_active": true,
+    "linked_pid": null,
+    "age_band": "<18"
+  },
+  {
+    "pid": "66bcd3a5...",
+    "id_card": "500103********2307",
+    "name": "卞灿",
+    "name_pinyin": [
+      "bian",
+      "can"
+    ],
+    "name_initials": "bc",
+    "birth_date": "1906-03-25",
+    "gender": "F",
+    "phone": "",
+    "source_system": "his_central_chengdu",
+    "created_at": "2026-06-14 17:12:43.035398+00:00",
+    "is_active": true,
+    "linked_pid": null,
+    "age_band": "65+"
+  },
+  {
+    "pid": "5990e7a6...",
+    "id_card": "310101********836X",
+    "name": "邓芳亮",
+    "name_pinyin": [
+      "deng",
+      "fang",
+      "liang"
+    ],
+    "name_initials": "dfl",
+    "birth_date": "1993-08-11",
+    "gender": "U",
+    "phone": "",
+    "source_system": "his_central_chengdu",
+    "created_at": "2026-06-14 17:12:43.035398+00:00",
+    "is_active": true,
+    "linked_pid": null,
+    "age_band": "18-44"
+  },
+  {
+    "pid": "a43fc1aa...",
+    "id_card": "610103********2543",
+    "name": "宗政蓉伟",
+    "name_pinyin": [
+      "zong",
+      "zheng",
+      "rong",
+      "wei"
+    ],
+    "name_initials": "zzrw",
+    "birth_date": "2021-12-16",
+    "gender": "F",
+    "phone": "",
+    "source_system": "his_central_wuhan",
+    "created_at": "2026-06-14 17:12:43.035398+00:00",
+    "is_active": true,
+    "linked_pid": null,
+    "age_band": "<18"
+  },
+  {
+    "pid": "d0d7d508...",
+    "id_card": "110105********2242",
+    "name": "梁西亮",
+    "name_pinyin": [
+      "liang",
+      "xi",
+      "liang"
+    ],
+    "name_initials": "lxl",
+    "birth_date": "1947-06-05",
+    "gender": "F",
+    "phone": "",
+    "source_system": "his_central_beijing",
+    "created_at": "2026-06-14 17:12:43.035398+00:00",
+    "is_active": true,
+    "linked_pid": null,
+    "age_band": "65+"
+  },
+  {
+    "pid": "169191ae...",
+    "id_card": "",
+    "name": "唐萍峰",
+    "name_pinyin": [
+      "tang",
+      "ping",
+      "feng"
+    ],
+    "name_initials": "tpf",
+    "birth_date": "1976-05-03",
+    "gender": "F",
+    "phone": "",
+    "source_system": "his_central_hangzhou",
+    "created_at": "2026-06-14 17:12:43.035398+00:00",
+    "is_active": true,
+    "linked_pid": null,
+    "age_band": "45-64"
+  },
+  {
+    "pid": "9ffc8dc3...",
+    "id_card": "510107********4249",
+    "name": "薛兰伟",
+    "name_pinyin": [
+      "xue",
+      "lan",
+      "wei"
+    ],
+    "name_initials": "xlw",
+    "birth_date": "2017-03-16",
+    "gender": "U",
+    "phone": "",
+    "source_system": "his_central_guangzhou",
+    "created_at": "2026-06-14 17:12:43.035398+00:00",
+    "is_active": true,
+    "linked_pid": null,
+    "age_band": "<18"
+  },
+  {
+    "pid": "14d7bfeb...",
+    "id_card": "310101********1972",
+    "name": "罗莎亮",
+    "name_pinyin": [
+      "luo",
+      "sha",
+      "liang"
+    ],
+    "name_initials": "lsl",
+    "birth_date": "1985-11-10",
+    "gender": "M",
+    "phone": "",
+    "source_system": "his_central_wuhan",
+    "created_at": "2026-06-14 17:12:43.035398+00:00",
+    "is_active": true,
+    "linked_pid": null,
+    "age_band": "18-44"
+  },
+  {
+    "pid": "14a33201...",
+    "id_card": "110105********1591",
+    "name": "寿芳",
+    "name_pinyin": [
+      "shou",
+      "fang"
+    ],
+    "name_initials": "sf",
+    "birth_date": "1904-09-08",
+    "gender": "M",
+    "phone": "",
+    "source_system": "his_central_wuhan",
+    "created_at": "2026-06-14 17:12:43.035398+00:00",
+    "is_active": true,
+    "linked_pid": null,
+    "age_band": "65+"
+  },
+  {
+    "pid": "b44e4077...",
+    "id_card": "",
+    "name": "臧南豪",
+    "name_pinyin": [
+      "zang",
+      "nan",
+      "hao"
+    ],
+    "name_initials": "znh",
+    "birth_date": "2001-07-25",
+    "gender": "U",
+    "phone": "",
+    "source_system": "his_central_wuhan",
+    "created_at": "2026-06-14 17:12:43.035398+00:00",
+    "is_active": true,
+    "linked_pid": null,
+    "age_band": "18-44"
+  },
+  {
+    "pid": "6cbff831...",
+    "id_card": "610103********8140",
+    "name": "於颖",
+    "name_pinyin": [
+      "wu",
+      "ying"
+    ],
+    "name_initials": "wy",
+    "birth_date": "1908-07-17",
+    "gender": "F",
+    "phone": "",
+    "source_system": "his_central_wuhan",
+    "created_at": "2026-06-14 17:12:43.035398+00:00",
+    "is_active": true,
+    "linked_pid": null,
+    "age_band": "65+"
+  },
+  {
+    "pid": "3903a793...",
+    "id_card": "310101********4383",
+    "name": "滑星豪",
+    "name_pinyin": [
+      "hua",
+      "xing",
+      "hao"
+    ],
+    "name_initials": "hxh",
+    "birth_date": "1952-10-02",
+    "gender": "F",
+    "phone": "",
+    "source_system": "his_central_hangzhou",
+    "created_at": "2026-06-14 17:12:43.035398+00:00",
+    "is_active": true,
+    "linked_pid": null,
+    "age_band": "65+"
+  },
+  {
+    "pid": "ed8718fd...",
+    "id_card": "500103********9656",
+    "name": "农亮平",
+    "name_pinyin": [
+      "nong",
+      "liang",
+      "ping"
+    ],
+    "name_initials": "nlp",
+    "birth_date": "1961-05-18",
+    "gender": "U",
+    "phone": "",
+    "source_system": "his_central_wuhan",
+    "created_at": "2026-06-14 17:12:43.035398+00:00",
+    "is_active": true,
+    "linked_pid": null,
+    "age_band": "65+"
+  },
+  {
+    "pid": "96f863c1...",
+    "id_card": "500103********3135",
+    "name": "强燕",
+    "name_pinyin": [
+      "qiang",
+      "yan"
+    ],
+    "name_initials": "qy",
+    "birth_date": "1994-07-09",
+    "gender": "M",
+    "phone": "",
+    "source_system": "his_central_chengdu",
+    "created_at": "2026-06-14 17:12:43.035398+00:00",
+    "is_active": true,
+    "linked_pid": null,
+    "age_band": "18-44"
+  },
+  {
+    "pid": "8339227b...",
+    "id_card": "330106********1249",
+    "name": "秋龙",
+    "name_pinyin": [
+      "qiu",
+      "long"
+    ],
+    "name_initials": "ql",
+    "birth_date": "2002-11-14",
+    "gender": "",
+    "phone": "",
+    "source_system": "his_central_beijing",
+    "created_at": "2026-06-14 17:12:43.035398+00:00",
+    "is_active": true,
+    "linked_pid": null,
+    "age_band": "18-44"
+  }
+]
